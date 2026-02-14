@@ -3,3 +3,23 @@ body {
     font-family: 'Courier New', Courier, monospace;
     background-color: white;
 }
+
+h1 {
+    background-color: lightgoldenrodyellow;
+    border-bottom: 2px solid black;
+    text-align: center;
+}
+
+h2 {
+    background-color: lightgrey;
+    border: 2px;
+    padding-left: 2%;
+    display: flow-root;
+}
+
+
+
+.wrap-img {
+    float: right;
+    margin-left: 20px;
+}
